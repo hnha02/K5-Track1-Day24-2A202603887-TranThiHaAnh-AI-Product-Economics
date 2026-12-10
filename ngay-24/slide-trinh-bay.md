@@ -41,6 +41,17 @@ Số của kịch bản cơ sở, trừ dòng ghi "xấu". Giữ nguyên chữ �
 | Tỷ lệ chia cho đối tác | trên 30% | trên 39,3% |
 | Chi phí có một khách | trên 12 triệu | trên 16,5 triệu |
 
+**Thử thêm (nâng cao, tính trên bản sao của file):**
+
+| Trường hợp | Biên sau chia | NPV cơ sở | Kịch bản xấu hết tiền |
+|---|---|---|---|
+| Gốc | 55,1% | 3.513 triệu | tháng 17 |
+| Gửi theo lô, giá token giảm 50% | 61,0% | 4.586 triệu | tháng 22 |
+| Đối tác đòi chia 30% | 45,1% (đáng lo) | 1.697 triệu | tháng 15 |
+| Cả hai | 51,0% | 2.770 triệu | tháng 17 |
+
+Gửi theo lô nên làm ngay vì trung tâm chấp nhận nhận kết quả trong 24 giờ. Nếu đối tác đòi tăng tỷ lệ chia, chỉ nhượng khi đã chuyển sang gửi theo lô và không vượt 30%.
+
 
 ## Link slide của nhóm (nếu có)
 
