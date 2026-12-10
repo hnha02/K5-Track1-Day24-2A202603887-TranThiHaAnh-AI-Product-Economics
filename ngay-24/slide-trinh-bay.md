@@ -4,7 +4,11 @@ Tự viết bằng lời của bạn, kể cả khi nhóm chiếu chung một b�
 
 ## Slide 1 · Kết luận
 
-<!-- Câu đầu tiên: quyết định + giá bán + 1 lý do bằng số. Ví dụ dạng câu: "Đề xuất [Làm / Thử nghiệm nhỏ … / Dừng], giá [số và cách tính tiền], vì [một con số chính]." Thử nghiệm nhỏ thì ghi quy mô và thời hạn. -->
+Đề xuất **Thử nghiệm nhỏ 6 tháng với 10 trung tâm** qua đối tác phân phối, giá **3.900.000 đồng/tháng** gồm 600 bài, vượt hạn mức 5.500 đồng/bài, vì kịch bản cơ sở có NPV +3,5 tỷ nhưng kịch bản xấu hết tiền ở tháng 17.
+
+- ChấmNhanh chấm 1 bài viết tiếng Anh 250–300 từ theo 4 tiêu chí kèm nhận xét, chi phí 1.619 đồng/bài, bán khoảng 7.800 đồng/bài.
+- Trung tâm lớn trả khoảng 57% chi phí giáo viên chấm bài; sau khi chia 20% cho đối tác, biên vẫn còn 55%.
+- Mở rộng khi: tỷ lệ rời bỏ ≤ 4,5%/tháng và doanh thu bình quân sau chia ≥ 5 triệu/trung tâm.
 
 
 ## Slide 2 · Bằng chứng
@@ -13,19 +17,29 @@ Số của kịch bản cơ sở, trừ dòng ghi "xấu". Giữ nguyên chữ �
 
 | Con số | Giá trị | Ở đâu trong file |
 |---|---|---|
-| Chi phí mỗi việc | <!-- Điền --> | Sheet 1, B24 |
-| Biên lợi nhuận gộp | <!-- Điền --> | Sheet 4, C7 |
-| LTV ÷ CAC | <!-- Điền --> | Sheet 4, C11 |
-| LTV ÷ CAC, kịch bản xấu | <!-- Điền --> | Sheet 4, D11 |
-| Hoàn vốn CAC (tháng) | <!-- Điền --> | Sheet 4, C12 |
-| Hoàn vốn CAC (tháng), kịch bản xấu | <!-- Điền --> | Sheet 4, D12 |
-| NPV 24 tháng | <!-- Điền --> | Sheet 5, C44 |
-| NPV 24 tháng, kịch bản xấu | <!-- Điền --> | Sheet 5, D44 |
-| Tháng hết tiền, kịch bản xấu | <!-- Điền: số tháng, hoặc "không hết tiền" --> | Sheet 5, D47 |
+| Chi phí mỗi việc | 1.619 đồng | Sheet 1, B24 |
+| Biên lợi nhuận gộp | 68,9% | Sheet 4, C7 |
+| LTV ÷ CAC | 11,4 | Sheet 4, C11 |
+| LTV ÷ CAC, kịch bản xấu | 2,9 | Sheet 4, D11 |
+| Hoàn vốn CAC (tháng) | 1,9 | Sheet 4, C12 |
+| Hoàn vốn CAC (tháng), kịch bản xấu | 4,7 | Sheet 4, D12 |
+| NPV 24 tháng | 3.513,1 triệu đồng | Sheet 5, C44 |
+| NPV 24 tháng, kịch bản xấu | −3.233,8 triệu đồng | Sheet 5, D44 |
+| Tháng hết tiền, kịch bản xấu | 17 | Sheet 5, D47 |
 
 ## Slide 3 · Rủi ro
 
-<!-- Biến nguy hiểm nhất (sheet 5, B66) và vì sao nó dễ thay đổi; luật xử lý NẾU – TRONG – THÌ – KHÔNG THÌ (sheet 7, câu 4); mức cảnh báo bạn sẽ theo dõi. -->
+**Biến nguy hiểm nhất: doanh thu bình quân.** Giảm 20% thì NPV mất 2,9 tỷ. Trung tâm lớn mang về 55% doanh thu; họ bỏ đi thì NPV còn khoảng −58 triệu. Doanh thu dễ tụt vì trung tâm nghỉ hè, đóng cửa, hoặc đối tác đòi tăng tỷ lệ chia.
+
+**Luật xử lý:** NẾU doanh thu bình quân sau chia dưới 4,5 triệu/trung tâm, TRONG 2 tháng liên tiếp trên ít nhất 10 trung tâm, THÌ dừng ký thêm trung tâm mới và phỏng vấn các trung tâm lớn để thiết kế lại gói. KHÔNG THÌ không giảm phí cố định và không nhận đòi tăng tỷ lệ chia của đối tác.
+
+**Mức cảnh báo (nguy = mức hoà vốn, sheet 5 dòng 72–77):**
+
+| Chỉ số | Đáng lo | Nguy |
+|---|---|---|
+| Doanh thu bình quân sau chia / trung tâm | dưới 4,5 triệu | dưới 3,95 triệu |
+| Tỷ lệ chia cho đối tác | trên 30% | trên 39,3% |
+| Chi phí có một khách | trên 12 triệu | trên 16,5 triệu |
 
 
 ## Link slide của nhóm (nếu có)
