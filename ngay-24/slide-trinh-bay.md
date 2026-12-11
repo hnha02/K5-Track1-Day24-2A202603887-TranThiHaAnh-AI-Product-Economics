@@ -27,6 +27,8 @@ Số của kịch bản cơ sở, trừ dòng ghi "xấu". Giữ nguyên chữ �
 | NPV 24 tháng, kịch bản xấu | −3.233,8 triệu đồng | Sheet 5, D44 |
 | Tháng hết tiền, kịch bản xấu | 17 | Sheet 5, D47 |
 
+Tiền mặt thấp nhất trong 24 tháng (sheet 5, dòng 46): cơ sở còn 1.727,1 triệu đồng, kịch bản xấu xuống −584,4 triệu đồng. Vì vậy chỉ thử nghiệm nhỏ, chưa mở rộng.
+
 ## Slide 3 · Rủi ro
 
 **Biến nguy hiểm nhất: doanh thu bình quân.** Giảm 20% thì NPV mất 2,9 tỷ. Trung tâm lớn mang về 55% doanh thu; họ bỏ đi thì NPV còn khoảng −58 triệu. Doanh thu dễ tụt vì trung tâm nghỉ hè, đóng cửa, hoặc đối tác đòi tăng tỷ lệ chia.
